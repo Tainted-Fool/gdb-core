@@ -1,0 +1,14 @@
+[project]
+name = "gcore"
+version = "0.1.0"
+description = "A convenience wrapper for inspecting Linux core dumps."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.pyright]
+typeCheckingMode = "strict"
