@@ -1,10 +1,10 @@
 # gcore
 
-> An exploit developer's shortcut for inspecting Linux core dumps.
+> A Python library and CLI for discovery, inspecting, and working with Linux core dumps.
 
 ## Philosophy
 
-`gcore` exists to remove repetitive tasks from crash analysis while staying true to the Unix philosophy:
+`gdb-core` exists to remove repetitive tasks from crash analysis while staying true to the Unix philosophy:
 
 > Do one thing and do it well.
 
@@ -19,7 +19,7 @@ gdb ./bof /tmp/core.bof.12345
 simply run:
 
 ```bash
-gcore
+gdb-core
 ```
 
 and immediately begin debugging.
